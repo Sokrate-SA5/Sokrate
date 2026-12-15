@@ -1,0 +1,6 @@
+{
+  "name": "Andreas Socratous — Sokrate",
+  "description": "Minimalist bilingual career showcase and Gemini 4 Live voice assistant Sokrate promoting Andreas Socratous.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
